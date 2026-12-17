@@ -45,12 +45,15 @@
   <!-- Main Container -->
   <main class="relative w-full max-w-2xl bg-[#141210] border border-amber-500/20 rounded-3xl p-6 sm:p-10 shadow-2xl mx-auto my-6">
 
-    <!-- Top-Right Share Utility Action -->
-    <button type="button" id="open-qr-btn"
-            aria-label="Share"
-            title="Share"
+    <!-- Top-Right Share Utility Action (Hub QR) -->
+    <button type="button"
+            data-qr-trigger
+            data-qr-title="K The Techman Hub"
+            data-qr-url="https://khadir-syed.github.io/"
+            aria-label="Share Hub QR"
+            title="Share Hub QR"
             class="group absolute top-5 right-5 sm:top-6 sm:right-6 inline-flex items-center gap-1.5 h-9 px-3.5 rounded-full bg-[#1C1917] border border-amber-500/30 hover:border-amber-400 hover:bg-amber-500/10 text-amber-400 transition-all shadow-md">
-      <i class="fa-solid fa-arrow-up-from-bracket text-xs"></i>
+      <i class="fa-solid fa-qrcode text-xs"></i>
       <span class="text-xs font-semibold tracking-wide text-stone-200 group-hover:text-amber-300">Share</span>
     </button>
 
@@ -100,6 +103,98 @@
       <p class="text-stone-400 text-xs mt-3 italic">
         "Mental models &gt; hype. Zero jargon."
       </p>
+
+      <!-- MOVED TO TOP: Social links with individual QR triggers -->
+      <nav class="mt-6" aria-label="Social links">
+        <div class="flex flex-wrap justify-center gap-3 sm:gap-4">
+
+          <!-- YouTube -->
+          <div class="flex flex-col items-center gap-1.5">
+            <a href="https://www.youtube.com/@k_thetechman?sub_confirmation=1" target="_blank" rel="noopener noreferrer" aria-label="Subscribe on YouTube"
+               class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
+              <i class="fa-brands fa-youtube text-lg"></i>
+            </a>
+            <button type="button"
+                    data-qr-trigger
+                    data-qr-title="YouTube · @k_thetechman"
+                    data-qr-url="https://www.youtube.com/@k_thetechman"
+                    class="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-md bg-[#1C1917] border border-stone-800 text-stone-400 hover:border-amber-500/40 hover:text-amber-300 transition-colors"
+                    title="Show YouTube QR Code">
+              <i class="fa-solid fa-qrcode text-[9px]"></i>
+              <span>QR</span>
+            </button>
+          </div>
+
+          <!-- Instagram -->
+          <div class="flex flex-col items-center gap-1.5">
+            <a href="https://www.instagram.com/k_thetechman" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+               class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
+              <i class="fa-brands fa-instagram text-lg"></i>
+            </a>
+            <button type="button"
+                    data-qr-trigger
+                    data-qr-title="Instagram · @k_thetechman"
+                    data-qr-url="https://www.instagram.com/k_thetechman"
+                    class="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-md bg-[#1C1917] border border-stone-800 text-stone-400 hover:border-amber-500/40 hover:text-amber-300 transition-colors"
+                    title="Show Instagram QR Code">
+              <i class="fa-solid fa-qrcode text-[9px]"></i>
+              <span>QR</span>
+            </button>
+          </div>
+
+          <!-- LinkedIn -->
+          <div class="flex flex-col items-center gap-1.5">
+            <a href="https://www.linkedin.com/in/khadir/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+               class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
+              <i class="fa-brands fa-linkedin-in text-lg"></i>
+            </a>
+            <button type="button"
+                    data-qr-trigger
+                    data-qr-title="LinkedIn · Khadir Syed"
+                    data-qr-url="https://www.linkedin.com/in/khadir/"
+                    class="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-md bg-[#1C1917] border border-stone-800 text-stone-400 hover:border-amber-500/40 hover:text-amber-300 transition-colors"
+                    title="Show LinkedIn QR Code">
+              <i class="fa-solid fa-qrcode text-[9px]"></i>
+              <span>QR</span>
+            </button>
+          </div>
+
+          <!-- Facebook -->
+          <div class="flex flex-col items-center gap-1.5">
+            <a href="https://www.facebook.com/kthetechman" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+               class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
+              <i class="fa-brands fa-facebook-f text-lg"></i>
+            </a>
+            <button type="button"
+                    data-qr-trigger
+                    data-qr-title="Facebook · kthetechman"
+                    data-qr-url="https://www.facebook.com/kthetechman"
+                    class="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-md bg-[#1C1917] border border-stone-800 text-stone-400 hover:border-amber-500/40 hover:text-amber-300 transition-colors"
+                    title="Show Facebook QR Code">
+              <i class="fa-solid fa-qrcode text-[9px]"></i>
+              <span>QR</span>
+            </button>
+          </div>
+
+          <!-- GitHub -->
+          <div class="flex flex-col items-center gap-1.5">
+            <a href="https://github.com/khadir-syed" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+               class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
+              <i class="fa-brands fa-github text-lg"></i>
+            </a>
+            <button type="button"
+                    data-qr-trigger
+                    data-qr-title="GitHub · khadir-syed"
+                    data-qr-url="https://github.com/khadir-syed"
+                    class="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-md bg-[#1C1917] border border-stone-800 text-stone-400 hover:border-amber-500/40 hover:text-amber-300 transition-colors"
+                    title="Show GitHub QR Code">
+              <i class="fa-solid fa-qrcode text-[9px]"></i>
+              <span>QR</span>
+            </button>
+          </div>
+
+        </div>
+      </nav>
     </header>
 
     <!-- SECTION 1: Primary Offer (the reason they tapped the bio link) -->
@@ -203,7 +298,7 @@
           </div>
         </div>
 
-        <!-- Blueprint 2: k_ai-basics (source view; live guide is the hero offer) -->
+        <!-- Blueprint 2: k_ai-basics -->
         <div class="flex flex-col justify-between p-4 rounded-2xl bg-[#1C1917] border border-stone-800 hover:border-amber-500/40 transition-all duration-200">
           <div>
             <div class="flex items-center justify-between mb-2">
@@ -242,8 +337,8 @@
       </div>
     </section>
 
-    <!-- SECTION 3: Watch / Read Next (links to specific content, not channel homepages) -->
-    <section class="mb-10">
+    <!-- SECTION 3: Watch / Read Next -->
+    <section class="mb-6">
       <div class="flex items-center justify-between mb-4 border-b border-stone-800/80 pb-2">
         <h2 class="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
           <i class="fa-solid fa-satellite-dish text-sm"></i> Watch &amp; Read Next
@@ -252,7 +347,7 @@
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-        <!-- 1: YouTube long-form (specific video) -->
+        <!-- 1: YouTube long-form -->
         <a href="https://www.youtube.com/watch?v=ZlTUEDSJbeo" target="_blank" rel="noopener noreferrer"
            class="group p-3.5 rounded-2xl bg-[#1C1917] border border-stone-800 hover:border-amber-500/60 hover:bg-[#24201c] transition-all duration-200 flex flex-col justify-between">
           <div>
@@ -314,33 +409,6 @@
       </div>
     </section>
 
-    <!-- SECTION 4: Follow (clean 5-channel ecosystem row) -->
-    <nav class="mb-2" aria-label="Social links">
-      <p class="text-center text-[11px] uppercase tracking-wider text-stone-500 mb-3">Follow along</p>
-      <div class="flex justify-center gap-3">
-        <a href="https://www.youtube.com/@k_thetechman?sub_confirmation=1" target="_blank" rel="noopener noreferrer" aria-label="Subscribe on YouTube"
-           class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
-          <i class="fa-brands fa-youtube text-lg"></i>
-        </a>
-        <a href="https://www.instagram.com/k_thetechman" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-           class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
-          <i class="fa-brands fa-instagram text-lg"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/khadir/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
-           class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
-          <i class="fa-brands fa-linkedin-in text-lg"></i>
-        </a>
-        <a href="https://www.facebook.com/kthetechman" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
-           class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
-          <i class="fa-brands fa-facebook-f text-lg"></i>
-        </a>
-        <a href="https://github.com/khadir-syed" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
-           class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center hover:scale-105 hover:bg-amber-500 hover:text-black transition-all">
-          <i class="fa-brands fa-github text-lg"></i>
-        </a>
-      </div>
-    </nav>
-
     <!-- Footer -->
     <footer class="mt-8 text-center border-t border-stone-800/80 pt-5">
       <p class="text-[11px] text-stone-500 tracking-wider uppercase font-medium">
@@ -350,7 +418,7 @@
 
   </main>
 
-  <!-- Share / QR Modal -->
+  <!-- Dynamic Share / QR Modal -->
   <div id="qr-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
     <div class="w-full max-w-xs rounded-3xl bg-[#141210] border border-amber-500/30 p-6 text-center shadow-2xl brand-frame relative">
       <button type="button" id="close-qr-btn" aria-label="Close Modal"
@@ -364,7 +432,7 @@
       <h3 id="qr-modal-title" class="text-base font-black text-white uppercase tracking-tight">
         Scan to Connect
       </h3>
-      <p class="text-xs text-stone-400 mt-1 mb-4">
+      <p id="qr-modal-subtitle" class="text-xs text-stone-400 mt-1 mb-4">
         Point any phone camera to open
       </p>
 
@@ -373,45 +441,69 @@
         <div id="site-qrcode"></div>
       </div>
 
-      <!-- One-Tap Copy Link Action -->
-      <button type="button" id="copy-link-btn"
-              class="w-full py-2.5 px-3 rounded-xl bg-amber-500 text-black hover:bg-amber-400 text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
-        <i class="fa-regular fa-copy text-xs"></i>
-        <span id="copy-link-text">Copy Link</span>
-      </button>
+      <!-- Actions: Copy Link + Open Link -->
+      <div class="flex gap-2">
+        <button type="button" id="copy-link-btn"
+                class="flex-1 py-2.5 px-3 rounded-xl bg-amber-500 text-black hover:bg-amber-400 text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+          <i class="fa-regular fa-copy text-xs"></i>
+          <span id="copy-link-text">Copy Link</span>
+        </button>
+        <a id="open-link-btn" href="https://khadir-syed.github.io/" target="_blank" rel="noopener noreferrer"
+           class="py-2.5 px-3 rounded-xl bg-[#1C1917] border border-stone-700 text-stone-200 hover:border-amber-500/50 hover:text-amber-300 text-xs font-bold transition-colors flex items-center justify-center gap-1.5">
+          <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+          <span>Open</span>
+        </a>
+      </div>
     </div>
   </div>
 
   <script>
-    // Show the email form only once a provider URL is set in data-action.
     (function () {
+      // Show the email form only once a provider URL is set in data-action.
       var f = document.getElementById('signup');
       var url = f && f.getAttribute('data-action');
       if (url) { f.setAttribute('action', url); f.classList.remove('hidden'); }
 
-      // Share / QR Modal & Copy Link Logic
-      var openBtn = document.getElementById('open-qr-btn');
-      var closeBtn = document.getElementById('close-qr-btn');
+      // Dynamic Share / QR Modal Logic
       var modal = document.getElementById('qr-modal');
+      var closeBtn = document.getElementById('close-qr-btn');
       var qrContainer = document.getElementById('site-qrcode');
+      var modalTitle = document.getElementById('qr-modal-title');
+      var modalSubtitle = document.getElementById('qr-modal-subtitle');
       var copyBtn = document.getElementById('copy-link-btn');
       var copyText = document.getElementById('copy-link-text');
-      var qrGenerated = false;
-      var hubUrl = 'https://khadir-syed.github.io/';
+      var openLinkBtn = document.getElementById('open-link-btn');
+      var triggers = document.querySelectorAll('[data-qr-trigger]');
+      var currentUrl = 'https://khadir-syed.github.io/';
 
-      openBtn.addEventListener('click', function () {
-        if (!qrGenerated && typeof QRCode !== 'undefined') {
+      function openQrModal(title, targetUrl) {
+        currentUrl = targetUrl;
+        modalTitle.textContent = title;
+        modalSubtitle.textContent = targetUrl.replace(/^https?:\/\//, '');
+        openLinkBtn.setAttribute('href', targetUrl);
+        copyText.textContent = 'Copy Link';
+
+        // Clear previous QR and regenerate cleanly
+        qrContainer.innerHTML = '';
+        if (typeof QRCode !== 'undefined') {
           new QRCode(qrContainer, {
-            text: hubUrl,
+            text: targetUrl,
             width: 168,
             height: 168,
             colorDark: '#111111',
             colorLight: '#FFFFFF',
             correctLevel: QRCode.CorrectLevel.H
           });
-          qrGenerated = true;
         }
         modal.classList.remove('hidden');
+      }
+
+      triggers.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var title = btn.getAttribute('data-qr-title') || 'Scan to Connect';
+          var targetUrl = btn.getAttribute('data-qr-url') || 'https://khadir-syed.github.io/';
+          openQrModal(title, targetUrl);
+        });
       });
 
       closeBtn.addEventListener('click', function () {
@@ -430,8 +522,8 @@
 
       if (copyBtn && navigator.clipboard) {
         copyBtn.addEventListener('click', function () {
-          navigator.clipboard.writeText(hubUrl).then(function () {
-            copyText.textContent = 'Link Copied!';
+          navigator.clipboard.writeText(currentUrl).then(function () {
+            copyText.textContent = 'Copied!';
             setTimeout(function () { copyText.textContent = 'Copy Link'; }, 2000);
           });
         });
